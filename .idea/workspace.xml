@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="4e8c53dd-3911-4252-986a-6d4fa5ec8af8" name="Changes" comment="Perform hyperparameter tuning for all three models.">
+      <change afterPath="$PROJECT_DIR$/.idea/CM2604 - Coursework.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/notebooks/analysis.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebooks/analysis.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;yindrasoma&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/yindrasoma/CM2604---Coursework.git&quot;,
+    &quot;accountId&quot;: &quot;54168813-03ba-480a-832c-49e91ae6b589&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3LYpUlTyH7kFE8nDbLR89ghWjtw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;database.data.extractors.current.export.id&quot;: &quot;CSV-Groovy.csv.groovy&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Yuvin/PycharmProjects/CM2604 - Coursework/data&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Yuvin\PycharmProjects\CM2604 - Coursework\data" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4e8c53dd-3911-4252-986a-6d4fa5ec8af8" name="Changes" comment="" />
+      <created>1793640875992</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1793640875992</updated>
+      <workItem from="1793640877009" duration="1847000" />
+      <workItem from="1793684603970" duration="693000" />
+      <workItem from="1793940297634" duration="3000" />
+      <workItem from="1794157929351" duration="9591000" />
+      <workItem from="1794192423713" duration="1017000" />
+      <workItem from="1794208373932" duration="114000" />
+      <workItem from="1794244230704" duration="1710000" />
+      <workItem from="1794844261873" duration="11337000" />
+      <workItem from="1795261436047" duration="11695000" />
+      <workItem from="1795350032852" duration="148000" />
+      <workItem from="1795350589268" duration="203000" />
+      <workItem from="1795355830747" duration="1486000" />
+      <workItem from="1795368397312" duration="1861000" />
+      <workItem from="1795530242994" duration="1421000" />
+      <workItem from="1795666308799" duration="17000" />
+      <workItem from="1795667902820" duration="67000" />
+      <workItem from="1795671950599" duration="246000" />
+      <workItem from="1796817938232" duration="465000" />
+      <workItem from="1796872560463" duration="225000" />
+      <workItem from="1796958870053" duration="2036000" />
+      <workItem from="1796965323025" duration="11084000" />
+      <workItem from="1796986681784" duration="4696000" />
+      <workItem from="1796998479036" duration="4706000" />
+      <workItem from="1797009810523" duration="8848000" />
+      <workItem from="1797053132212" duration="1336000" />
+      <workItem from="1797054488308" duration="1689000" />
+      <workItem from="1797065026536" duration="214000" />
+      <workItem from="1797093700491" duration="1225000" />
+      <workItem from="1797133322421" duration="257000" />
+      <workItem from="1797153148072" duration="82000" />
+      <workItem from="1797172771690" duration="1392000" />
+      <workItem from="1797174911897" duration="200000" />
+      <workItem from="1797189252877" duration="3072000" />
+      <workItem from="1797217160824" duration="6000" />
+      <workItem from="1797230847358" duration="4161000" />
+      <workItem from="1797248191251" duration="5484000" />
+      <workItem from="1797255251805" duration="3327000" />
+    </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1793641953739</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1793641953739</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Add csv and analysis notebook">
+      <option name="closed" value="true" />
+      <created>1793642615644</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1793642615644</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Perform basic analysis and ensure correct data types are used">
+      <option name="closed" value="true" />
+      <created>1794161403714</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1794161403714</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Handle missing values and duplicated data">
+      <option name="closed" value="true" />
+      <created>1794161640213</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1794161640213</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Inspect data distribution among whether churned or not">
+      <option name="closed" value="true" />
+      <created>1794162778880</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1794162778880</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Compare the three numeric features between those who churned and not">
+      <option name="closed" value="true" />
+      <created>1794164280804</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1794164280804</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Compare the categorical features between those who churned and not">
+      <option name="closed" value="true" />
+      <created>1794166802775</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1794166802775</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Create and analyze correlation matrix">
+      <option name="closed" value="true" />
+      <created>1794167595829</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1794167595829</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Convert &quot;TotalCharges&quot; &amp; drop &quot;customerID&quot;">
+      <option name="closed" value="true" />
+      <created>1794847960097</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1794847960097</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Encode binary and multi categorical columns">
+      <option name="closed" value="true" />
+      <created>1794852618017</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1794852618017</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Split data for training and testing and scale accordingly">
+      <option name="closed" value="true" />
+      <created>1794853809636</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1794853809636</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Perform cross-validation for the three baseline classification models">
+      <option name="closed" value="true" />
+      <created>1794856234226</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1794856234226</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Perform hyperparameter tuning for all three models.">
+      <option name="closed" value="true" />
+      <created>1795273379068</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1795273379068</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <MESSAGE value="Add csv and analysis notebook" />
+    <MESSAGE value="Perform basic analysis and ensure correct data types are used" />
+    <MESSAGE value="Handle missing values and duplicated data" />
+    <MESSAGE value="Inspect data distribution among whether churned or not" />
+    <MESSAGE value="Compare the three numeric features between those who churned and not" />
+    <MESSAGE value="Compare the categorical features between those who churned and not" />
+    <MESSAGE value="Create and analyze correlation matrix" />
+    <MESSAGE value="Convert &quot;TotalCharges&quot; &amp; drop &quot;customerID&quot;" />
+    <MESSAGE value="Encode binary and multi categorical columns" />
+    <MESSAGE value="Split data for training and testing and scale accordingly" />
+    <MESSAGE value="Perform cross-validation for the three baseline classification models" />
+    <MESSAGE value="Perform hyperparameter tuning for all three models." />
+    <option name="LAST_COMMIT_MESSAGE" value="Perform hyperparameter tuning for all three models." />
+  </component>
+</project>
