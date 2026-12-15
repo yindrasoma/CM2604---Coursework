@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="4e8c53dd-3911-4252-986a-6d4fa5ec8af8" name="Changes" comment="Perform hyperparameter tuning for all three models.">
-      <change afterPath="$PROJECT_DIR$/.idea/CM2604 - Coursework.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="4e8c53dd-3911-4252-986a-6d4fa5ec8af8" name="Changes" comment="Explain hyperparameters tuned and results">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/notebooks/analysis.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/notebooks/analysis.ipynb" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -110,7 +107,10 @@
       <workItem from="1797217160824" duration="6000" />
       <workItem from="1797230847358" duration="4161000" />
       <workItem from="1797248191251" duration="5484000" />
-      <workItem from="1797255251805" duration="3327000" />
+      <workItem from="1797255251805" duration="6983000" />
+      <workItem from="1797273582857" duration="5066000" />
+      <workItem from="1797281279618" duration="1577000" />
+      <workItem from="1797305419025" duration="6218000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -216,7 +216,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795273379068</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="Explain hyperparameters tuned and results">
+      <option name="closed" value="true" />
+      <created>1797258669136</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1797258669136</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -247,6 +255,7 @@
     <MESSAGE value="Split data for training and testing and scale accordingly" />
     <MESSAGE value="Perform cross-validation for the three baseline classification models" />
     <MESSAGE value="Perform hyperparameter tuning for all three models." />
-    <option name="LAST_COMMIT_MESSAGE" value="Perform hyperparameter tuning for all three models." />
+    <MESSAGE value="Explain hyperparameters tuned and results" />
+    <option name="LAST_COMMIT_MESSAGE" value="Explain hyperparameters tuned and results" />
   </component>
 </project>
